@@ -1,0 +1,32 @@
+{
+  "name": "herdsman-game",
+  "version": "1.0.0",
+  "description": "2D herding game prototype using PixiJS v8 and TypeScript with SOLID principles",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "pixijs",
+    "typescript",
+    "game",
+    "2d",
+    "herding",
+    "solid-principles",
+    "state-pattern"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pixi.js": "^8.5.2",
+    "@pixi/sound": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
